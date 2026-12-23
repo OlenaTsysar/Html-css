@@ -1,0 +1,7 @@
+@use "../variables/index";
+
+@mixin typograph ($size: 18px, $weight: 600, $color: $primary) {
+    font-size: $size;
+    font-weight: $weight;
+    color: $color;
+}
