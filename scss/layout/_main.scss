@@ -3,5 +3,8 @@
 main {
     @include mixins.flex (column);
     gap: 20px; 
-    background-color: aqua;
+
+    section {
+        border: 2px solid black;
+    }
 }

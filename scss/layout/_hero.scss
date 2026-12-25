@@ -1,0 +1,65 @@
+@use "../mixins/mixins";
+@use "../variables/index" as *;
+@use "../components/components";
+
+.hero {
+    position: relative;
+    height: 682px;
+    width: 1169px;
+    @include mixins.flex(row);
+
+    &_text {
+        width: 50%;
+        position: relative;
+        top: 85px;
+        @include mixins.flex(column);
+    }
+
+    &_lorem {
+        width: 443px;
+        height: 95px;
+        @include mixins.typograph($x2medium, $thin, $secondary);
+        line-height: 30px;
+        margin-top: 30px;
+        letter-spacing: -3%;
+    }
+
+    h2 {
+        width: 380px;
+        height: 256px;
+        @include mixins.typograph($x3large, $moderate, $primary);
+    }
+
+    &_button {
+        width: 178px;
+        padding: 19px 46px;
+        background-color: $pick;
+        margin-top: 20px;
+
+        border-radius: 36px;
+        @include mixins.typograph($x2medium, $moderate, $background);
+        white-space: nowrap;
+    }
+
+    
+    &_picture {
+        width: 45%;
+        @include mixins.flex();
+        justify-content: space-between;
+        position: relative;
+
+    }
+    &_img {
+        position: absolute;
+        top: 38px;
+        left: 38px;
+        display: block;
+        object-fit: cover;
+    
+        width: 465px;
+        height: 611px;
+    }
+    .vpravo {
+        align-self: flex-end;
+    }
+}
