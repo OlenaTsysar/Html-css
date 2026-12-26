@@ -1,0 +1,94 @@
+@use "../mixins/mixins";
+@use "../variables/index" as *;
+@use "../components/components";
+
+.news {
+    @include mixins.size_block (1587px, 1140px);
+    @include mixins.flex(row);
+
+    &_left {
+        @include mixins.size_block ($width: 50%);
+    }
+
+    &_text_1 {
+        @include mixins.typograph ($x3medium, $moderate, $pick);
+        line-height: 32px;
+    }
+
+    &_text_2 {
+        @include mixins.typograph ($x2large, $moderate, $primary);
+        line-height: 111px;
+    }
+
+    &_left_div_img {
+        @include mixins.flex();
+        justify-content: space-between;
+        position: relative;
+        margin-bottom: 600px;
+    }
+
+    &_img_left {
+        display: block;
+        @include mixins.size_block (566px,400px);
+        object-fit: cover;
+        position: absolute;
+        top: 100px;
+        left: 50px;
+    }
+
+    &_text_3 {
+        @include mixins.typograph ($medium, $fat, $date);
+        line-height: 25px;        
+    }
+
+    &_text_4 {
+        @include mixins.size_block (256px, 430px);
+        @include mixins.typograph ($x3large, $moderate, $primary);
+        letter-spacing: -3%;
+    }
+
+    &_text_5 {
+        @include mixins.size_block ($width: 395px);
+        @include mixins.typograph ($medium, $thin, $secondary);
+        letter-spacing: -3%;
+        line-height: 24px;
+        margin-bottom: 24px;
+    }
+
+    &_learn_more {
+        @include mixins.flex();
+    }
+
+    &_text_7 {
+        display: block;
+        @include mixins.typograph ($medium, $moderate, $pick);
+        line-height: 2;
+        letter-spacing: -3%;
+    }
+
+    &_text_marker {
+        @include mixins.size_block (2px, 21px);
+        background-color: $pick;
+    }
+
+    &_right {
+        @include mixins.size_block ($width: 50%);
+        @include mixins.flex();
+        justify-content: flex-end;
+    }
+
+    &_right_div_img {
+        @include mixins.size_block (616px, 450px);
+        @include mixins.flex();
+        align-self: flex-end;
+        position: relative;
+    }
+
+    &_img_right {
+        @include mixins.size_block (566px, 400px);
+        align-self: flex-end;
+        position: absolute;
+        bottom: 0;
+    }
+}
+

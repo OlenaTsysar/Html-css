@@ -141,8 +141,8 @@ h2{
     color: #A5AEED;
 }
 .news_text_4 {
-    width: 430px;
-    height: 256px;
+    /* @include mixins.size_block (430px, 256px); */
+
     font-size: 68px;
     font-weight: 600;
     color: #000545;

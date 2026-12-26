@@ -5,3 +5,8 @@
     font-weight: $weight;
     color: $color;
 }
+
+@mixin size_block ($height: auto, $width: auto) {
+    height: $height;
+    width: $width;
+}

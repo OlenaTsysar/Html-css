@@ -1,5 +1,6 @@
 @use "../mixins/mixins";
 
+
 main {
     @include mixins.flex (column);
     gap: 20px; 

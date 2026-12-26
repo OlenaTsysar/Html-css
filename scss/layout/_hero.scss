@@ -4,20 +4,18 @@
 
 .hero {
     position: relative;
-    height: 682px;
-    width: 1169px;
+    @include mixins.size_block (682px, 1169px);
     @include mixins.flex(row);
 
     &_text {
-        width: 50%;
+        @include mixins.size_block ($width: 50%);
         position: relative;
         top: 85px;
         @include mixins.flex(column);
     }
 
     &_lorem {
-        width: 443px;
-        height: 95px;
+        @include mixins.size_block (95px, 443px);
         @include mixins.typograph($x2medium, $thin, $secondary);
         line-height: 30px;
         margin-top: 30px;
@@ -25,13 +23,12 @@
     }
 
     h2 {
-        width: 380px;
-        height: 256px;
+        @include mixins.size_block (256px, 380px);
         @include mixins.typograph($x3large, $moderate, $primary);
     }
 
     &_button {
-        width: 178px;
+        @include mixins.size_block ($width: 178px);
         padding: 19px 46px;
         background-color: $pick;
         margin-top: 20px;
@@ -43,7 +40,7 @@
 
     
     &_picture {
-        width: 45%;
+        @include mixins.size_block ($width: 45%);
         @include mixins.flex();
         justify-content: space-between;
         position: relative;
@@ -55,11 +52,7 @@
         left: 38px;
         display: block;
         object-fit: cover;
-    
-        width: 465px;
-        height: 611px;
+        @include mixins.size_block (611px, 465px);
     }
-    .vpravo {
-        align-self: flex-end;
-    }
+
 }
