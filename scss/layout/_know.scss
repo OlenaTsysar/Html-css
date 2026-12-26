@@ -1,0 +1,20 @@
+@use "../mixins/mixins";
+@use "../variables/index" as *;
+@use "../components/components";
+
+.know {
+    @include mixins.size_block (608px, 1093px);
+
+    &_text_1 {
+        @include mixins.typograph ($x3medium, $moderate, $pick);
+    }
+
+    &_text_2 {
+        @include mixins.typograph ($x2large, $moderate, $primary);
+    }
+
+    &_text_4 {
+        @include mixins.size_block (86px, 301px);
+        @include mixins.typograph ($x3small, $thin, $secondary);
+    }
+}

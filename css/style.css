@@ -195,3 +195,25 @@ main section {
   position: absolute;
   bottom: 0;
 }
+
+.know {
+  height: 608px;
+  width: 1093px;
+}
+.know_text_1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2945FF;
+}
+.know_text_2 {
+  font-size: 51px;
+  font-weight: 600;
+  color: #000545;
+}
+.know_text_4 {
+  height: 86px;
+  width: 301px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #393F4D;
+}
