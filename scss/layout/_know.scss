@@ -2,6 +2,7 @@
 @use "../variables/index" as *;
 @use "../components/components";
 
+
 .know {
     @include mixins.size_block (608px, 1093px);
 
@@ -12,9 +13,32 @@
     &_text_2 {
         @include mixins.typograph ($x2large, $moderate, $primary);
     }
+    &_block {
+        @include mixins.grid_column();
+    }
+
+    &_clutch {
+        @include mixins.flex(column);
+        gap: 20px;
+        @include mixins.size_block($height: 364px);
+
+    }
+
+    &_clutch_img {
+        @include mixins.size_block (96px, 105px);
+    }
+
+    &_text_3 {
+        @include mixins.size_block (27px, 126px);
+        @include mixins.typograph ($x3medium, $moderate, $primary);
+        line-height: 111%;
+        letter-spacing: -3%;
+    }
 
     &_text_4 {
         @include mixins.size_block (86px, 301px);
         @include mixins.typograph ($x3small, $thin, $secondary);
+        line-height: 28px;
+        letter-spacing: -3%;
     }
 }

@@ -210,10 +210,36 @@ main section {
   font-weight: 600;
   color: #000545;
 }
+.know_block {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.know_clutch {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: 364px;
+  width: auto;
+}
+.know_clutch_img {
+  height: 96px;
+  width: 105px;
+}
+.know_text_3 {
+  height: 27px;
+  width: 126px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #000545;
+  line-height: 111%;
+  letter-spacing: -3%;
+}
 .know_text_4 {
   height: 86px;
   width: 301px;
   font-size: 14px;
   font-weight: 400;
   color: #393F4D;
+  line-height: 28px;
+  letter-spacing: -3%;
 }
