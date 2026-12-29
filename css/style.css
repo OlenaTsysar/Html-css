@@ -43,8 +43,8 @@ body {
   font-weight: 400;
   color: #393F4D;
   line-height: 30px;
-  margin-top: 30px;
   letter-spacing: -3%;
+  margin-top: 30px;
 }
 .hero h2 {
   height: 256px;
@@ -52,6 +52,8 @@ body {
   font-size: 68px;
   font-weight: 600;
   color: #000545;
+  line-height: 111%;
+  letter-spacing: -3%;
 }
 .hero_button {
   height: auto;
@@ -63,6 +65,8 @@ body {
   font-size: 18px;
   font-weight: 600;
   color: #FFFFFF;
+  line-height: 100%;
+  letter-spacing: -3%;
   white-space: nowrap;
 }
 .hero_picture {
@@ -108,12 +112,14 @@ main section {
   font-weight: 600;
   color: #2945FF;
   line-height: 32px;
+  letter-spacing: -3%;
 }
 .news_text_2 {
   font-size: 51px;
   font-weight: 600;
   color: #000545;
-  line-height: 111px;
+  line-height: 111%;
+  letter-spacing: -3%;
 }
 .news_left_div_img {
   display: flex;
@@ -137,6 +143,7 @@ main section {
   font-weight: 700;
   color: #A5AEED;
   line-height: 25px;
+  letter-spacing: -3%;
 }
 .news_text_4 {
   height: 256px;
@@ -144,6 +151,7 @@ main section {
   font-size: 68px;
   font-weight: 600;
   color: #000545;
+  line-height: 75px;
   letter-spacing: -3%;
 }
 .news_text_5 {
@@ -152,8 +160,8 @@ main section {
   font-size: 16px;
   font-weight: 400;
   color: #393F4D;
-  letter-spacing: -3%;
   line-height: 24px;
+  letter-spacing: -3%;
   margin-bottom: 24px;
 }
 .news_learn_more {
@@ -165,7 +173,7 @@ main section {
   font-size: 16px;
   font-weight: 600;
   color: #2945FF;
-  line-height: 2;
+  line-height: 100%;
   letter-spacing: -3%;
 }
 .news_text_marker {
@@ -199,47 +207,100 @@ main section {
 .know {
   height: 608px;
   width: 1093px;
+  margin-left: 148px;
 }
 .know_text_1 {
   font-size: 24px;
   font-weight: 600;
   color: #2945FF;
+  line-height: 32px;
+  letter-spacing: -3%;
 }
 .know_text_2 {
   font-size: 51px;
   font-weight: 600;
   color: #000545;
+  line-height: 111%;
+  letter-spacing: -3%;
+  margin-top: 26px;
 }
 .know_block {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+  margin-top: 101px;
 }
 .know_clutch {
+  margin-left: 2px;
+}
+.know_clutch, .know_backpack {
   display: flex;
   flex-direction: column;
-  gap: 20px;
   height: 364px;
   width: auto;
 }
 .know_clutch_img {
   height: 96px;
   width: 105px;
+  margin-top: 3px;
 }
-.know_text_3 {
+.know .text_3 {
+  display: inline-block;
   height: 27px;
-  width: 126px;
+  width: 157px;
   font-size: 24px;
   font-weight: 600;
   color: #000545;
   line-height: 111%;
   letter-spacing: -3%;
+  margin-top: 40px;
 }
-.know_text_4 {
-  height: 86px;
-  width: 301px;
+.know .text_4 {
+  display: inline-block;
   font-size: 14px;
   font-weight: 400;
   color: #393F4D;
   line-height: 28px;
   letter-spacing: -3%;
+  margin-top: 16px;
+  margin-bottom: 15px;
+  height: 86px;
+  width: 301px;
+}
+.know_backpack_img {
+  height: 94px;
+  width: 110px;
+  margin-left: -15px;
+}
+.know_traveller {
+  height: 369px;
+  width: 374px;
+  background-color: #2945FF;
+  box-shadow: 0px 11px 17px 0px rgba(41, 69, 255, 0.2);
+  border-radius: 24px;
+  padding-left: 34px;
+}
+.know_traveller #negativ {
+  color: #FFFFFF;
+}
+.know .know_traveller_text_3 {
+  height: 35px;
+  width: 296px;
+  margin-top: 22px;
+}
+.know .know_traveller_text_4 {
+  height: 86px;
+  width: 333px;
+  margin-top: 8px;
+}
+.know_traveller_img {
+  height: 88psx;
+  width: 105px;
+  margin-top: 29px;
+}
+.know .traveller_marker {
+  background-color: #FFFFFF;
+}
+.know .traveller_text_7 {
+  margin-top: 15px;
+  color: #FFFFFF;
 }

@@ -1,9 +1,11 @@
 @use "../variables/index";
 
-@mixin typograph ($size: 18px, $weight: 600, $color: $primary) {
+@mixin typograph ($size: 18px, $weight: 600, $color: $primary, $height: 100%, $letter: -3%) {
     font-size: $size;
     font-weight: $weight;
     color: $color;
+    line-height: $height;
+    letter-spacing: $letter;
 }
 
 @mixin size_block ($height: auto, $width: auto) {

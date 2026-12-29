@@ -11,13 +11,12 @@
     }
 
     &_text_1 {
-        @include mixins.typograph ($x3medium, $moderate, $pick);
-        line-height: 32px;
+        @include mixins.typograph ($x3medium, $moderate, $pick, 32px);
     }
 
     &_text_2 {
-        @include mixins.typograph ($x2large, $moderate, $primary);
-        line-height: 111px;
+        @include mixins.typograph ($x2large, $moderate, $primary, 111%);
+
     }
 
     &_left_div_img {
@@ -37,21 +36,17 @@
     }
 
     &_text_3 {
-        @include mixins.typograph ($medium, $fat, $date);
-        line-height: 25px;        
+        @include mixins.typograph ($medium, $fat, $date, 25px);
     }
 
     &_text_4 {
         @include mixins.size_block (256px, 430px);
-        @include mixins.typograph ($x3large, $moderate, $primary);
-        letter-spacing: -3%;
+        @include mixins.typograph ($x3large, $moderate, $primary, 75px);
     }
 
     &_text_5 {
         @include mixins.size_block ($width: 395px);
-        @include mixins.typograph ($medium, $thin, $secondary);
-        letter-spacing: -3%;
-        line-height: 24px;
+        @include mixins.typograph ($medium, $thin, $secondary, 24px);
         margin-bottom: 24px;
     }
 
@@ -62,8 +57,7 @@
     &_text_7 {
         display: block;
         @include mixins.typograph ($medium, $moderate, $pick);
-        line-height: 2;
-        letter-spacing: -3%;
+
     }
 
     &_text_marker {
