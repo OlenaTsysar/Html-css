@@ -10,13 +10,9 @@
         @include mixins.size_block ($width: 50%);
     }
 
-    &_text_1 {
-        @include mixins.typograph ($x3medium, $moderate, $pick, 32px);
-    }
-
-    &_text_2 {
-        @include mixins.typograph ($x2large, $moderate, $primary, 111%);
-
+    .news_text_2 {
+        margin-top: 26px;
+        margin-bottom: 54px;
     }
 
     &_left_div_img {
@@ -39,30 +35,14 @@
         @include mixins.typograph ($medium, $fat, $date, 25px);
     }
 
-    &_text_4 {
+    .news_text_4 {
         @include mixins.size_block (256px, 430px);
-        @include mixins.typograph ($x3large, $moderate, $primary, 75px);
     }
 
     &_text_5 {
         @include mixins.size_block ($width: 395px);
         @include mixins.typograph ($medium, $thin, $secondary, 24px);
         margin-bottom: 24px;
-    }
-
-    &_learn_more {
-        @include mixins.flex();
-    }
-
-    &_text_7 {
-        display: block;
-        @include mixins.typograph ($medium, $moderate, $pick);
-
-    }
-
-    &_text_marker {
-        @include mixins.size_block (2px, 21px);
-        background-color: $pick;
     }
 
     &_right {
@@ -75,6 +55,7 @@
         @include mixins.size_block (616px, 450px);
         @include mixins.flex();
         align-self: flex-end;
+        margin-top: 210px;
         position: relative;
     }
 

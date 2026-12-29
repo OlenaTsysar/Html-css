@@ -5,14 +5,9 @@
 
 .know {
     @include mixins.size_block (608px, 1093px);
-    margin-left: 148px;
+    // margin-left: 148px;
 
-    &_text_1 {
-        @include mixins.typograph ($x3medium, $moderate, $pick, 32px);
-    }
-
-    &_text_2 {
-        @include mixins.typograph ($x2large, $moderate, $primary, 111%);
+    .know_text_2 {
         margin-top: 26px;
     }
     &_block {
@@ -26,27 +21,12 @@
 
     &_clutch, &_backpack {
         @include mixins.flex(column);
-        // gap: 15px;
         @include mixins.size_block($height: 364px);
     }
 
     &_clutch_img {
         @include mixins.size_block (96px, 105px);
         margin-top: 3px;
-    }
-
-    .text_3 {
-        display: inline-block;
-        @include mixins.size_block (27px, 157px);
-        @include mixins.typograph ($x3medium, $moderate, $primary, 111%);
-        margin-top: 40px;
-    }
-    .text_4 {
-        display: inline-block;
-        @include mixins.typograph ($x3small, $thin, $secondary, 28px);
-        margin-top: 16px;
-        margin-bottom: 15px;
-        @include mixins.size_block (86px, 301px);
     }
 
     &_backpack_img {
@@ -64,7 +44,6 @@
         #negativ {
             color: $background;
         }
-
     }
 
     .know_traveller_text_3 {
@@ -79,14 +58,14 @@
 
     &_traveller_img {
         @include mixins.size_block (88psx, 105px);
-        margin-top: 29px;
+        margin-top: 20px;
     }
 
     .traveller_marker {
         background-color: $background;
     }
-    .traveller_text_7 {
-        margin-top: 15px;
+    .traveller_learn {
+        // margin-top: 6px;
         color: $background;
     }
 

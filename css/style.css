@@ -4,11 +4,6 @@
   box-sizing: border-box;
 }
 
-body {
-  position: relative;
-  font-family: "Inter", sans-serif;
-}
-
 .dots {
   width: 124px;
   height: 205px;
@@ -19,6 +14,78 @@ body {
 
 .vpravo {
   align-self: flex-end;
+}
+
+body {
+  position: relative;
+  font-family: "Inter", sans-serif;
+}
+
+.text_name {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2945FF;
+  line-height: 32px;
+  letter-spacing: -3%;
+}
+
+.text_large {
+  font-size: 61px;
+  font-weight: 600;
+  color: #000545;
+  line-height: 111%;
+  letter-spacing: -3%;
+}
+
+.text_medium {
+  font-size: 61px;
+  font-weight: 600;
+  color: #000545;
+  line-height: 111%;
+  letter-spacing: -3%;
+}
+
+.text_3 {
+  height: 27px;
+  width: 157px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #000545;
+  line-height: 111%;
+  letter-spacing: -3%;
+  margin-top: 40px;
+}
+
+.text_4 {
+  font-size: 14px;
+  font-weight: 400;
+  color: #393F4D;
+  line-height: 28px;
+  letter-spacing: -3%;
+  margin-top: 16px;
+  margin-bottom: 15px;
+  height: 86px;
+  width: 301px;
+}
+
+.learn_more {
+  display: flex;
+  flex-direction: column;
+}
+
+.text_learn {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: #2945FF;
+  line-height: 100%;
+  letter-spacing: -3%;
+}
+
+.text_marker {
+  height: 2px;
+  width: 21px;
+  background-color: #2945FF;
 }
 
 .hero {
@@ -107,19 +174,9 @@ main section {
   height: auto;
   width: 50%;
 }
-.news_text_1 {
-  font-size: 24px;
-  font-weight: 600;
-  color: #2945FF;
-  line-height: 32px;
-  letter-spacing: -3%;
-}
-.news_text_2 {
-  font-size: 51px;
-  font-weight: 600;
-  color: #000545;
-  line-height: 111%;
-  letter-spacing: -3%;
+.news .news_text_2 {
+  margin-top: 26px;
+  margin-bottom: 54px;
 }
 .news_left_div_img {
   display: flex;
@@ -145,14 +202,9 @@ main section {
   line-height: 25px;
   letter-spacing: -3%;
 }
-.news_text_4 {
+.news .news_text_4 {
   height: 256px;
   width: 430px;
-  font-size: 68px;
-  font-weight: 600;
-  color: #000545;
-  line-height: 75px;
-  letter-spacing: -3%;
 }
 .news_text_5 {
   height: auto;
@@ -163,23 +215,6 @@ main section {
   line-height: 24px;
   letter-spacing: -3%;
   margin-bottom: 24px;
-}
-.news_learn_more {
-  display: flex;
-  flex-direction: column;
-}
-.news_text_7 {
-  display: block;
-  font-size: 16px;
-  font-weight: 600;
-  color: #2945FF;
-  line-height: 100%;
-  letter-spacing: -3%;
-}
-.news_text_marker {
-  height: 2px;
-  width: 21px;
-  background-color: #2945FF;
 }
 .news_right {
   height: auto;
@@ -194,6 +229,7 @@ main section {
   display: flex;
   flex-direction: column;
   align-self: flex-end;
+  margin-top: 210px;
   position: relative;
 }
 .news_img_right {
@@ -207,21 +243,8 @@ main section {
 .know {
   height: 608px;
   width: 1093px;
-  margin-left: 148px;
 }
-.know_text_1 {
-  font-size: 24px;
-  font-weight: 600;
-  color: #2945FF;
-  line-height: 32px;
-  letter-spacing: -3%;
-}
-.know_text_2 {
-  font-size: 51px;
-  font-weight: 600;
-  color: #000545;
-  line-height: 111%;
-  letter-spacing: -3%;
+.know .know_text_2 {
   margin-top: 26px;
 }
 .know_block {
@@ -242,29 +265,6 @@ main section {
   height: 96px;
   width: 105px;
   margin-top: 3px;
-}
-.know .text_3 {
-  display: inline-block;
-  height: 27px;
-  width: 157px;
-  font-size: 24px;
-  font-weight: 600;
-  color: #000545;
-  line-height: 111%;
-  letter-spacing: -3%;
-  margin-top: 40px;
-}
-.know .text_4 {
-  display: inline-block;
-  font-size: 14px;
-  font-weight: 400;
-  color: #393F4D;
-  line-height: 28px;
-  letter-spacing: -3%;
-  margin-top: 16px;
-  margin-bottom: 15px;
-  height: 86px;
-  width: 301px;
 }
 .know_backpack_img {
   height: 94px;
@@ -295,12 +295,27 @@ main section {
 .know_traveller_img {
   height: 88psx;
   width: 105px;
-  margin-top: 29px;
+  margin-top: 20px;
 }
 .know .traveller_marker {
   background-color: #FFFFFF;
 }
-.know .traveller_text_7 {
-  margin-top: 15px;
+.know .traveller_learn {
   color: #FFFFFF;
+}
+
+.reviews {
+  height: 669px;
+  width: 1469px;
+}
+.reviews .reviews_text_2 {
+  margin-top: 26px;
+  margin-bottom: 68px;
+}
+.reviews_block {
+  height: 429px;
+  width: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
 }

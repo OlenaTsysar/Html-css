@@ -1,0 +1,22 @@
+@use "../mixins/mixins";
+@use "../variables/index" as *;
+@use "../components/components";
+
+.reviews {
+    // @include mixins.flex();
+    @include mixins.size_block (669px, 1469px);
+
+    .reviews_text_2 {
+        margin-top: 26px;
+        margin-bottom: 68px;
+    }
+
+    &_block {
+        @include mixins.size_block ($height: 429px);
+        @include mixins.grid_column();
+        gap: 30px;
+       
+    }
+
+    
+}

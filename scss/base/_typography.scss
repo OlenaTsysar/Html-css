@@ -1,4 +1,48 @@
+@use "../mixins/mixins";
+@use "../variables/index" as *;
+@use "../components/components";
+
 body {
     position: relative;
     font-family: "Inter", sans-serif;
+}
+
+.text_name {
+    @include mixins.typograph ($x3medium, $moderate, $pick, 32px);
+}
+
+.text_large {
+    @include mixins.typograph ($x2large, $moderate, $primary, 111%);
+}
+
+.text_medium {
+    @include mixins.typograph ($x2large, $moderate, $primary, 111%);
+}
+
+.text_3 {
+    // display: inline-block;
+    @include mixins.size_block (27px, 157px);
+    @include mixins.typograph ($x3medium, $moderate, $primary, 111%);
+    margin-top: 40px;
+}
+.text_4 {
+    // display: inline-block;
+    @include mixins.typograph ($x3small, $thin, $secondary, 28px);
+    margin-top: 16px;
+    margin-bottom: 15px;
+    @include mixins.size_block (86px, 301px);
+}
+
+.learn_more {
+    @include mixins.flex();
+}
+
+.text_learn {
+    display: block;
+    @include mixins.typograph ($medium, $moderate, $pick);
+}
+
+.text_marker {
+    @include mixins.size_block (2px, 21px);
+    background-color: $pick;
 }
