@@ -18,5 +18,31 @@
        
     }
 
-    
+    &_trisha_lion, &_lionel_tech, &_britney_spears {
+        @include components.reviews_column;
+    }
+
+    &_name {
+        @include mixins.typograph ($large, $moderate, $primary);
+        @include mixins.size_block($height: 37px);
+        margin-top: 23px;
+        margin-bottom: 13px;
+    }
+
+    &_paragraph {
+        @include mixins.typograph ($x2medium, $moderate, $pick);
+        @include mixins.size_block ($height: 19px);
+    }
+
+    &_text {
+        @include mixins.size_block (140px, 353px);
+        @include mixins.typograph ($x3small, $xthin, $secondary, 150%);
+        font-style: italic;
+        margin-top: 15px;
+        text-align: center;
+    }
+
+    .shop_item {
+        @include components.button();
+    }
 }

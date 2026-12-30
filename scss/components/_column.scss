@@ -1,0 +1,14 @@
+@use "../mixins/mixins";
+@use "../variables/index" as *;
+
+@mixin reviews_column {
+        @include mixins.flex;
+        align-items: center;
+        background-image: url('../pictures/Reviews/Rectangle_14.png');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        img {
+            @include mixins.size_block (94px, 97px);
+        }
+}
