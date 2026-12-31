@@ -16,28 +16,14 @@
 
     &_lorem {
         @include mixins.size_block (95px, 443px);
-        @include mixins.typograph($x2medium, $thin, $secondary, 30px);
         margin-top: 30px;
 
     }
 
     h2 {
         @include mixins.size_block (256px, 380px);
-        @include mixins.typograph($x3large, $moderate, $primary, 111%);
     }
 
-    &_button {
-        @include mixins.size_block ($width: 178px);
-        padding: 19px 46px;
-        background-color: $pick;
-        margin-top: 20px;
-
-        border-radius: 36px;
-        @include mixins.typograph($x2medium, $moderate, $background);
-        white-space: nowrap;
-    }
-
-    
     &_picture {
         @include mixins.size_block ($width: 45%);
         @include mixins.flex();

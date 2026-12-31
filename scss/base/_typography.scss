@@ -12,11 +12,15 @@ body {
 }
 
 .text_large {
-    @include mixins.typograph ($x2large, $moderate, $primary, 111%);
+    @include mixins.typograph ($x3large, $moderate, $primary, 111%);
 }
 
 .text_medium {
     @include mixins.typograph ($x2large, $moderate, $primary, 111%);
+}
+
+.text_lorem {
+    @include mixins.typograph($x2medium, $thin, $secondary, 30px);
 }
 
 .text_3 {

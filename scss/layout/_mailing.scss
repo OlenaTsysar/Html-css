@@ -1,0 +1,49 @@
+@use "../mixins/mixins";
+@use "../variables/index" as *;
+@use "../components/components";
+
+.mailing {
+    @include mixins.size_block (792px, 1202px);
+    @include mixins.flex (row);
+    flex-wrap: wrap;
+    position: relative;
+    flex-shrink: 0;
+
+    &_blue_block {
+        @include mixins.size_block (563px, 1062px);
+        background-color: $pick;
+        margin-left: 13px;
+        flex-shrink: 0;
+    }
+
+    &_photo_block {
+        @include mixins.size_block (720px, 1140px);
+        flex-shrink: 0;
+        background-image: url('../../pictures/Mailing/image_13.png');
+        background-size: cover;
+        position: absolute;
+        top: 24px;
+        left: 18px;
+    }
+
+    &_text_block {
+        @include mixins.flex;
+        margin-left: 670px;
+        margin-top: 24px;
+    }
+
+    &_text_1 {
+        @include mixins.size_block (228px, 380px);
+        margin-top: 116px;
+        color: $background;
+    }
+
+    &_text_2 {
+        @include mixins.size_block (95px, 365px);
+        margin-top: 15px;
+        color: $background;
+    }
+    .vpravo {
+        margin-left: auto;
+    }
+}

@@ -1,7 +1,7 @@
 @use "../mixins/mixins";
 @use "../variables/index" as *;
 
-@mixin button() {
+@mixin button {
     @include mixins.size_block (56px, 208px);
     border-radius: 69.5px;
     border: 0.69px solid $pick;
@@ -9,4 +9,15 @@
     padding: 13.2px 31.95px;
     background-color: $background;
 
+}
+
+.button {
+    @include mixins.size_block ($width: 178px);
+    padding: 19px 46px;
+    background-color: $pick;
+    margin-top: 20px;
+    border: none;
+    border-radius: 36px;
+    @include mixins.typograph($x2medium, $moderate, $background);
+    white-space: nowrap;
 }

@@ -16,6 +16,22 @@
   align-self: flex-end;
 }
 
+.button {
+  height: auto;
+  width: 178px;
+  padding: 19px 46px;
+  background-color: #2945FF;
+  margin-top: 20px;
+  border: none;
+  border-radius: 36px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #FFFFFF;
+  line-height: 100%;
+  letter-spacing: -3%;
+  white-space: nowrap;
+}
+
 body {
   position: relative;
   font-family: "Inter", sans-serif;
@@ -30,7 +46,7 @@ body {
 }
 
 .text_large {
-  font-size: 61px;
+  font-size: 68px;
   font-weight: 600;
   color: #000545;
   line-height: 111%;
@@ -42,6 +58,14 @@ body {
   font-weight: 600;
   color: #000545;
   line-height: 111%;
+  letter-spacing: -3%;
+}
+
+.text_lorem {
+  font-size: 18px;
+  font-weight: 400;
+  color: #393F4D;
+  line-height: 30px;
   letter-spacing: -3%;
 }
 
@@ -106,35 +130,11 @@ body {
 .hero_lorem {
   height: 95px;
   width: 443px;
-  font-size: 18px;
-  font-weight: 400;
-  color: #393F4D;
-  line-height: 30px;
-  letter-spacing: -3%;
   margin-top: 30px;
 }
 .hero h2 {
   height: 256px;
   width: 380px;
-  font-size: 68px;
-  font-weight: 600;
-  color: #000545;
-  line-height: 111%;
-  letter-spacing: -3%;
-}
-.hero_button {
-  height: auto;
-  width: 178px;
-  padding: 19px 46px;
-  background-color: #2945FF;
-  margin-top: 20px;
-  border-radius: 36px;
-  font-size: 18px;
-  font-weight: 600;
-  color: #FFFFFF;
-  line-height: 100%;
-  letter-spacing: -3%;
-  white-space: nowrap;
 }
 .hero_picture {
   height: auto;
@@ -376,4 +376,52 @@ main section {
   letter-spacing: -3%;
   padding: 13.2px 31.95px;
   background-color: #FFFFFF;
+}
+
+.mailing {
+  height: 792px;
+  width: 1202px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  position: relative;
+  flex-shrink: 0;
+}
+.mailing_blue_block {
+  height: 563px;
+  width: 1062px;
+  background-color: #2945FF;
+  margin-left: 13px;
+  flex-shrink: 0;
+}
+.mailing_photo_block {
+  height: 720px;
+  width: 1140px;
+  flex-shrink: 0;
+  background-image: url("../../pictures/Mailing/image_13.png");
+  background-size: cover;
+  position: absolute;
+  top: 24px;
+  left: 18px;
+}
+.mailing_text_block {
+  display: flex;
+  flex-direction: column;
+  margin-left: 670px;
+  margin-top: 24px;
+}
+.mailing_text_1 {
+  height: 228px;
+  width: 380px;
+  margin-top: 116px;
+  color: #FFFFFF;
+}
+.mailing_text_2 {
+  height: 95px;
+  width: 365px;
+  margin-top: 15px;
+  color: #FFFFFF;
+}
+.mailing .vpravo {
+  margin-left: auto;
 }
