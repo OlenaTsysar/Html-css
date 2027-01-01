@@ -1,5 +1,6 @@
-@mixin grid_column {
+@mixin grid_column ($quantity: 1) {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat($quantity, 1fr);
 
 }

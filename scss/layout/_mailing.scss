@@ -12,7 +12,7 @@
     &_blue_block {
         @include mixins.size_block (563px, 1062px);
         background-color: $pick;
-        margin-left: 13px;
+        margin-left: 10px;
         flex-shrink: 0;
     }
 
@@ -24,6 +24,7 @@
         position: absolute;
         top: 24px;
         left: 18px;
+        z-index: 10;
     }
 
     &_text_block {
@@ -41,9 +42,10 @@
     &_text_2 {
         @include mixins.size_block (95px, 365px);
         margin-top: 15px;
-        color: $background;
+        color: $secondary;
     }
     .vpravo {
         margin-left: auto;
+        // transform: translateY(-178px);
     }
 }

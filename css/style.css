@@ -2,6 +2,8 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
 }
 
 .dots {
@@ -250,6 +252,7 @@ main section {
 .know_block {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(1, 1fr);
   margin-top: 101px;
 }
 .know_clutch {
@@ -317,6 +320,7 @@ main section {
   width: auto;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(1, 1fr);
   gap: 30px;
 }
 .reviews_trisha_lion, .reviews_lionel_tech, .reviews_britney_spears {
@@ -391,7 +395,7 @@ main section {
   height: 563px;
   width: 1062px;
   background-color: #2945FF;
-  margin-left: 13px;
+  margin-left: 10px;
   flex-shrink: 0;
 }
 .mailing_photo_block {
@@ -403,6 +407,7 @@ main section {
   position: absolute;
   top: 24px;
   left: 18px;
+  z-index: 10;
 }
 .mailing_text_block {
   display: flex;
@@ -420,8 +425,62 @@ main section {
   height: 95px;
   width: 365px;
   margin-top: 15px;
-  color: #FFFFFF;
+  color: #393F4D;
 }
 .mailing .vpravo {
   margin-left: auto;
+}
+
+.brands {
+  height: 708px;
+  width: 1137px;
+  display: flex;
+  flex-direction: column;
+}
+.brands_text_2 {
+  margin-top: 25px;
+  margin-bottom: 50px;
+}
+.brands_container {
+  height: 500px;
+  width: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 14px;
+  grid-template-areas: "hermes adidas nike" "gucci chanel lous";
+}
+.brands_container li {
+  height: 223px;
+  width: 370px;
+  border: 1px solid grba(#000000, 20%);
+}
+.brands_container .hermes {
+  grid-area: hermes;
+}
+.brands_container .adidas {
+  grid-area: adidas;
+}
+.brands_container .nike {
+  grid-area: nike;
+}
+.brands_container .gucci {
+  grid-area: gucci;
+}
+.brands_container .chanel {
+  grid-area: chanel;
+}
+.brands_container .lous {
+  grid-area: lous;
+  background-image: url("../../pictures/Brands/rectangle_22.png");
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.brands_container .lous .first {
+  margin-inline: auto;
+}
+.brands_container .lous .second {
+  align-self: flex-end;
+  transform: translateY(40px);
 }

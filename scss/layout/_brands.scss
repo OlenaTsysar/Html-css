@@ -1,0 +1,70 @@
+@use "../mixins/mixins";
+@use "../variables/index" as *;
+@use "../components/components";
+
+.brands {
+    @include mixins.size_block (708px, 1137px);
+    @include mixins.flex;
+
+    &_text_2 {
+        margin-top: 25px;
+        margin-bottom: 50px;
+    }
+
+    &_container {
+        @include mixins.size_block ($height: 500px);
+        @include mixins.grid_column (2);
+        gap: 14px;
+        grid-template-areas: 
+        "hermes adidas nike"
+        "gucci chanel lous";
+
+        li {
+            @include mixins.size_block (223px, 370px);
+            border: 1px solid grba($navigate, 20%);
+        }
+        .hermes {
+            grid-area: hermes;
+        }
+
+        .adidas {
+            grid-area: adidas;
+        }
+
+        .nike {
+            grid-area: nike;
+        }
+
+        .gucci {
+            grid-area: gucci;
+        }
+
+        .chanel {
+            grid-area: chanel;
+        }
+
+        .lous {
+            grid-area: lous;
+            background-image: url('../../pictures/Brands/rectangle_22.png');
+            @include mixins.flex;
+            align-items: center;
+            
+            .first {
+                margin-inline: auto;
+                // display: flex;
+                // justify-content: center;
+                // align-items: center;
+                // width: 100%;
+                // align-self: center;
+                // justify-content: center;
+                // margin: 0 auto;
+            // display: flex;
+            // justify-content: center;
+        }
+            .second {
+                align-self:flex-end;
+                transform: translateY(40px);
+            }
+        }
+    }
+}
